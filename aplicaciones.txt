@@ -1,0 +1,319 @@
+/Applications/AirDroid Cast.app:
+Contents
+
+/Applications/Alfred 5.app:
+Contents
+
+/Applications/AliExpress.app:
+WrappedBundle
+Wrapper
+
+/Applications/AnyDesk.app:
+Contents
+
+/Applications/Apache NetBeans.app:
+Contents
+
+/Applications/App for Google Authenticator.app:
+Contents
+
+/Applications/Authenticator.app:
+Contents
+
+/Applications/Battery Monitor.app:
+Contents
+
+/Applications/battery.app:
+Contents
+
+/Applications/BlueStacks.app:
+Contents
+
+/Applications/Brave Browser.app:
+Contents
+
+/Applications/CapCut.app:
+Contents
+
+/Applications/CCleaner.app:
+Contents
+
+/Applications/ChatGPT.app:
+Contents
+
+/Applications/Chrome Remote Desktop Host Uninstaller.app:
+Contents
+
+/Applications/Claude.app:
+Contents
+
+/Applications/ColorChecker Camera Calibration.app:
+Contents
+
+/Applications/DBeaver.app:
+Contents
+
+/Applications/Docker.app:
+Contents
+
+/Applications/dockey.app:
+Contents
+
+/Applications/Dropover.app:
+Contents
+
+/Applications/Easy Access.app:
+Contents
+
+/Applications/Easy Audio Mixer.app:
+Contents
+
+/Applications/Eclipse Installer.app:
+Contents
+
+/Applications/Eclipse.app:
+Contents
+
+/Applications/FileZilla Server.app:
+Contents
+
+/Applications/Firefox.app:
+Contents
+
+/Applications/Flycut.app:
+Contents
+
+/Applications/Folx.app:
+Contents
+
+/Applications/FortiClientUninstaller.app:
+Contents
+
+/Applications/FortiClientVPN.app:
+WrappedBundle
+Wrapper
+
+/Applications/Gifski.app:
+Contents
+
+/Applications/GIMP.app:
+Contents
+
+/Applications/GitHub Desktop.app:
+Contents
+
+/Applications/Google Chrome.app:
+Contents
+
+/Applications/Google Docs.app:
+Contents
+
+/Applications/Google Sheets.app:
+Contents
+
+/Applications/Google Slides.app:
+Contents
+
+/Applications/hisuite.app:
+Contents
+
+/Applications/IINA.app:
+Contents
+
+/Applications/iMovie.app:
+Contents
+
+/Applications/IntelliJ IDEA.app:
+Contents
+
+/Applications/iScreen Shoter.app:
+Contents
+
+/Applications/iTerm.app:
+Contents
+
+/Applications/JDownloader2.app:
+Contents
+
+/Applications/JSON Peep.app:
+Contents
+
+/Applications/Keka.app:
+Contents
+
+/Applications/Keynote Creator Studio.app:
+Contents
+
+/Applications/Keynote.app:
+Contents
+
+/Applications/kitty.app:
+Contents
+
+/Applications/LibreOffice.app:
+Contents
+
+/Applications/LocalSend.app:
+Contents
+
+/Applications/Logi Options.app:
+Contents
+
+/Applications/logioptionsplus.app:
+Contents
+
+/Applications/MagicQuit.app:
+Contents
+
+/Applications/Mi Movistar.app:
+WrappedBundle
+Wrapper
+
+/Applications/Microsoft Bing for Safari.app:
+Contents
+
+/Applications/Microsoft Excel.app:
+Contents
+
+/Applications/Microsoft Teams.app:
+Contents
+
+/Applications/Min.app:
+Contents
+
+/Applications/MongoDB Compass.app:
+Contents
+
+/Applications/MySQLWorkbench.app:
+Contents
+
+/Applications/Numbers Creator Studio.app:
+Contents
+
+/Applications/Ollama.app:
+Contents
+
+/Applications/One Markdown.app:
+Contents
+
+/Applications/OneDrive.app:
+Contents
+
+/Applications/Pages Creator Studio.app:
+Contents
+
+/Applications/Pages.app:
+Contents
+
+/Applications/Pastel.app:
+Contents
+
+/Applications/PDF 7.app:
+Contents
+
+/Applications/Perplexity.app:
+Contents
+
+/Applications/PhotosRevive.app:
+Contents
+
+/Applications/Postgres.app:
+Contents
+
+/Applications/Postman Interceptor.app:
+Contents
+
+/Applications/Postman.app:
+Contents
+
+/Applications/PowerShell.app:
+Contents
+
+/Applications/QR Capture.app:
+Contents
+
+/Applications/RAR Extractor.app:
+Contents
+
+/Applications/Raycast.app:
+Contents
+
+/Applications/Safari.app:
+Contents
+
+/Applications/Sider.app:
+Contents
+
+/Applications/SimpleClient.app:
+Contents
+
+/Applications/Sourcetree.app:
+Contents
+
+/Applications/Spark Desktop.app:
+Contents
+
+/Applications/SpeakLine.app:
+Contents
+
+/Applications/Speedtest.app:
+Contents
+
+/Applications/SpringToolsForEclipse.app:
+Contents
+
+/Applications/Sublime Text.app:
+Contents
+
+/Applications/Tableau Desktop (Apple silicon) 2025.2.app:
+Contents
+
+/Applications/TablePlus.app:
+Contents
+
+/Applications/Talana Next.app:
+WrappedBundle
+Wrapper
+
+/Applications/Telegram.app:
+Contents
+
+/Applications/The Powder Toy.app:
+Contents
+
+/Applications/Toad for Oracle.app:
+Contents
+
+/Applications/Typora.app:
+Contents
+
+/Applications/uFTP Server.app:
+Contents
+
+/Applications/Unzip - RAR ZIP 7Z Unarchiver.app:
+Contents
+
+/Applications/Visual Studio Code.app:
+Contents
+
+/Applications/VLC.app:
+Contents
+
+/Applications/VMware Fusion.app:
+Contents
+
+/Applications/WezTerm.app:
+Contents
+
+/Applications/WhatsApp.app:
+Contents
+
+/Applications/Windows App.app:
+Contents
+
+/Applications/Wondershare Filmora Mac.app:
+Contents
+
+
+
+
